@@ -20,6 +20,16 @@
     "lbl:longitude":26.723421,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101748151 name=TAY language=eng privateuse=variant: \"TAY is the IATA code of Tartu Airport and \u30c6\u30a4 is its katakana rendering; neither is a name of the city.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101748151 name=\u30c6\u30a4 language=jpn privateuse=preferred: \"TAY is the IATA code of Tartu Airport and \u30c6\u30a4 is its katakana rendering; neither is a name of the city.\"",
+            "property":"name:jpn_x_preferred"
+        }
+    ],
     "mps:latitude":58.369831,
     "mps:longitude":26.728488,
     "mz:hierarchy_label":1,
@@ -96,9 +106,6 @@
     ],
     "name:eng_x_preferred":[
         "Tartu"
-    ],
-    "name:eng_x_variant":[
-        "TAY"
     ],
     "name:epo_x_preferred":[
         "Tartu"
@@ -181,7 +188,6 @@
         "Tartu"
     ],
     "name:jpn_x_preferred":[
-        "\u30c6\u30a4",
         "\u30bf\u30eb\u30c8\u30a5"
     ],
     "name:kaa_x_preferred":[
@@ -599,7 +605,7 @@
     "wof:lang_x_spoken":[
         "est"
     ],
-    "wof:lastmodified":1690875685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tartu",
     "wof:parent_id":1713314027,
     "wof:placetype":"locality",

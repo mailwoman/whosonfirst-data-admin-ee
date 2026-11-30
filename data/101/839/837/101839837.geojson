@@ -15,6 +15,16 @@
     "lbl:longitude":26.359459,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101839837 name=Rakvere_vald language=est privateuse=variant: \"Rakvere vald is Rakvere Parish, a separate rural municipality surrounding the town (county 1713305719), and one row carries an underscore.\"",
+            "property":"name:est_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101839837 name=Rakvere vald language=und privateuse=variant: \"Rakvere vald is Rakvere Parish, a separate rural municipality surrounding the town (county 1713305719), and one row carries an underscore.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":59.342347,
     "mps:longitude":26.360441,
     "mz:hierarchy_label":1,
@@ -80,9 +90,6 @@
     ],
     "name:est_x_preferred":[
         "Rakvere"
-    ],
-    "name:est_x_variant":[
-        "Rakvere_vald"
     ],
     "name:fas_x_preferred":[
         "\u0631\u0627\u06a9\u0648\u0631\u0647"
@@ -211,7 +218,6 @@
         "\u0420\u0430\u043a\u0432\u0435\u0440\u0435"
     ],
     "name:und_x_variant":[
-        "Rakvere vald",
         "Rakwere",
         "Vezenberg"
     ],
@@ -306,7 +312,7 @@
     "wof:lang_x_spoken":[
         "est"
     ],
-    "wof:lastmodified":1690875709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rakvere",
     "wof:parent_id":1713314069,
     "wof:placetype":"locality",

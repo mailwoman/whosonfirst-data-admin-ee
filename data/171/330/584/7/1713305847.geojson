@@ -24,6 +24,13 @@
     ],
     "lbl:latitude":59.404663,
     "lbl:longitude":24.67714,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 794965: \"Mustam\u00e4e\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/794965"
+        }
+    ],
     "mps:latitude":59.404663,
     "mps:longitude":24.67714,
     "mz:hierarchy_label":1,
@@ -47,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "ee-mamt:okood":"482"
+        "ee-mamt:okood":"482",
+        "gn:id":794965
     },
     "wof:concordances_official":"ee-mamt:okood",
     "wof:coterminous":[
@@ -72,7 +80,7 @@
     "wof:lang_x_spoken":[
         "est"
     ],
-    "wof:lastmodified":1695876832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mustam\u00e4e",
     "wof:parent_id":1713305645,
     "wof:placetype":"localadmin",

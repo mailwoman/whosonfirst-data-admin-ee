@@ -15,6 +15,16 @@
     "lbl:longitude":25.560616,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101815135 name=Paide_vald language=est privateuse=variant: \"Paide vald was Paide Parish, a separate rural municipality around the town until 2017, and one row carries an underscore.\"",
+            "property":"name:est_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101815135 name=Paide vald language=und privateuse=variant: \"Paide vald was Paide Parish, a separate rural municipality around the town until 2017, and one row carries an underscore.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":58.879962,
     "mps:longitude":25.545146,
     "mz:hierarchy_label":1,
@@ -70,9 +80,6 @@
     ],
     "name:est_x_preferred":[
         "Paide"
-    ],
-    "name:est_x_variant":[
-        "Paide_vald"
     ],
     "name:fas_x_preferred":[
         "\u067e\u0627\u06cc\u062f\u0647"
@@ -195,7 +202,6 @@
         "\u041f\u0430\u0439\u0434\u0435"
     ],
     "name:und_x_variant":[
-        "Paide vald",
         "Payde",
         "Veisenshtein",
         "Veisenshteyn",
@@ -282,7 +288,7 @@
     "wof:lang_x_spoken":[
         "est"
     ],
-    "wof:lastmodified":1690875689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paide",
     "wof:parent_id":1713308101,
     "wof:placetype":"locality",
